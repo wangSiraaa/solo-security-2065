@@ -3,3 +3,6 @@ __pycache__/
 *.db-*
 packages.json
 inventory.json
+.venv/
+artifacts/
+demo_artifacts/
